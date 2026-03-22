@@ -33,7 +33,7 @@ Rest-frame features show slightly better performance compared to lab-frame featu
 
 ## Notebook
 
-👉 [ml4sci-hepsim-gsoc26.ipynb](ml4sci-hepsim-gsoc26.ipynb)
+👉 [ml4sci-hepsim-gsoc26.ipynb](ml4sci_hepsim_gsoc26.ipynb)
 
 ## Requirements
 
